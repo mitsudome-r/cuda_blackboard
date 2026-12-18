@@ -2,8 +2,8 @@
 Changelog for package cuda_blackboard
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.6.0 (2026-12-18)
+------------------
 * feat: export the CMake targets of the libraries (`#40 <https://github.com/mitsudome-r/cuda_blackboard/issues/40>`_)
   * feat: export the CMake targets of the libraries
   cuda_blackboard calls autoware_ament_auto_package(EXPORT_LIBRARY_TARGETS) instead of ament_auto_package(). The package now installs a CMake export file, and consumers can link ${cuda_blackboard_TARGETS}. The classic variables stay.
